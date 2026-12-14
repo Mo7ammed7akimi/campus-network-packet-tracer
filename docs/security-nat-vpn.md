@@ -42,9 +42,3 @@ inter-site traffic is not translated.
 | IPsec transform set | `ESP_AES_SHA` (esp-aes, esp-sha-hmac) |
 | Crypto map | `OUTSIDE_MAP 10` |
 | Pre-shared key | `<PRE_SHARED_KEY>` (not stored in the repo) |
-
-The original configs were missing `crypto map OUTSIDE_MAP interface outside`.
-It was added on the ASA, which returned `WARNING: crypto map has incomplete entries`.
-
-**TODO:** confirm the tunnel with `show crypto ikev1 sa` and `show crypto ipsec sa`
-(non-zero encaps/decaps). Record the result in [verification.md](verification.md).
