@@ -55,4 +55,4 @@ are marked **TODO** in the docs. Start with [docs/known-issues.md](docs/known-is
 
 ## Tools
 
-Cisco Packet Tracer (8.x or later recommended for ASA 5506-X and WLC-PT support).
+Cisco Packet Tracer 9.0.1.
