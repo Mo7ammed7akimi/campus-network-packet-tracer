@@ -1,0 +1,46 @@
+! Device: Router0 (main WAN edge, 1941) - captured hostname: Router
+version 15.1
+no service timestamps log datetime msec
+no service timestamps debug datetime msec
+no service password-encryption
+!
+hostname Router
+!
+ip cef
+no ipv6 cef
+!
+spanning-tree mode pvst
+!
+interface GigabitEthernet0/0
+ ip address 10.0.0.2 255.255.255.252
+ ip nat inside
+ duplex auto
+ speed auto
+!
+interface GigabitEthernet0/1
+ ip address 8.8.8.1 255.255.255.0
+ ip nat outside
+ duplex auto
+ speed auto
+!
+interface Vlan1
+ no ip address
+ shutdown
+!
+ip nat inside source list 101 interface GigabitEthernet0/1 overload
+ip classless
+ip route 192.168.0.0 255.255.0.0 10.0.0.1
+ip route 10.0.0.4 255.255.255.252 8.8.8.2
+ip route 192.168.50.0 255.255.255.0 8.8.8.2
+!
+ip flow-export version 9
+!
+access-list 101 deny ip 192.168.0.0 0.0.255.255 192.168.50.0 0.0.0.255
+access-list 101 permit ip 192.168.0.0 0.0.255.255 any
+!
+line con 0
+line aux 0
+line vty 0 4
+ login
+!
+end

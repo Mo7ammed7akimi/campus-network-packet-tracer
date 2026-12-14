@@ -1,0 +1,82 @@
+! Device: Multilayer Switch (3560-24PS) - hostname: Switch_Multilayer
+version 12.2(37)SE1
+no service timestamps log datetime msec
+no service timestamps debug datetime msec
+no service password-encryption
+!
+hostname Switch_Multilayer
+!
+ip routing
+!
+spanning-tree mode pvst
+!
+interface FastEthernet0/1
+ description server
+ switchport access vlan 10
+ switchport mode access
+ switchport port-security
+ switchport port-security mac-address sticky
+ switchport port-security mac-address sticky 0009.7C5B.24E3
+!
+interface FastEthernet0/2
+ description WLC
+ switchport access vlan 10
+ switchport mode access
+ switchport port-security
+ switchport port-security mac-address sticky
+ switchport port-security mac-address sticky 0090.0CD4.1875
+!
+interface FastEthernet0/3
+ no switchport
+ ip address 172.16.0.2 255.255.255.252
+ duplex auto
+ speed auto
+!
+! Fa0/4 - Fa0/24: shutdown
+!
+interface GigabitEthernet0/1
+ switchport trunk encapsulation dot1q
+ switchport mode trunk
+!
+interface GigabitEthernet0/2
+ switchport trunk encapsulation dot1q
+ switchport mode trunk
+!
+interface Vlan1
+ no ip address
+ shutdown
+!
+interface Vlan10
+ mac-address 0060.7085.b001
+ ip address 192.168.10.1 255.255.255.0
+!
+interface Vlan20
+ mac-address 0060.7085.b002
+ ip address 192.168.20.1 255.255.255.0
+ ip helper-address 192.168.10.2
+!
+interface Vlan30
+ mac-address 0060.7085.b003
+ ip address 192.168.30.1 255.255.255.0
+ ip helper-address 192.168.10.2
+!
+ip classless
+ip route 0.0.0.0 0.0.0.0 172.16.0.1
+!
+ip flow-export version 9
+!
+! Defined but NOT applied to any interface (see docs/known-issues.md)
+ip access-list extended GUEST_ISOLATION
+ permit udp any host 192.168.10.3 range 5246 5247
+ permit udp any host 192.168.10.2 eq domain
+ deny ip any 192.168.0.0 0.0.255.255
+ permit ip any any
+!
+line con 0
+line aux 0
+line vty 0 4
+ login
+!
+end
+!
+! VLAN database (show vlan brief): 10 Basement, 20 Floor1, 30 Floor2
