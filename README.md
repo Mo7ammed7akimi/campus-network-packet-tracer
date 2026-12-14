@@ -39,7 +39,7 @@ firewall, a layer-3 core, two floors, servers and wireless, plus a remote branch
     └── topology.png
 ```
 
-Add your Packet Tracer file as `topology/campus.pkt` before pushing.
+The source project file will be uploaded to topology/campus.pkt.
 
 ## Config note
 
@@ -50,8 +50,7 @@ Hostnames are shown as captured (several are still the defaults `Router`,
 
 ## Status
 
-Documented from captured configs and screenshots. Items that were not verified
-are marked **TODO** in the docs. Start with [docs/known-issues.md](docs/known-issues.md).
+In Progress. [docs/known-issues.md](docs/known-issues.md).
 
 ## Tools
 
