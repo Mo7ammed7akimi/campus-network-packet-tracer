@@ -38,13 +38,6 @@ firewall, a layer-3 core, two floors, servers and wireless, plus a remote branch
 
 The source project file will be uploaded to topology/campus.pkt.
 
-## Config note
-
-Files in `configs/` are `show running-config` output captured from the lab.
-Secrets are replaced with placeholders (`<PRE_SHARED_KEY>`, `<EMAIL_PASSWORD>`).
-Hostnames are shown as captured (several are still the defaults `Router`,
-`ciscoasa` and `Switch`); the device name for each file is in its header comment.
-
 ## Status
 
 In Progress. [docs/known-issues.md](docs/known-issues.md).
