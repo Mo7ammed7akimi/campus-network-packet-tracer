@@ -30,8 +30,6 @@ firewall, a layer-3 core, two floors, servers and wireless, plus a remote branch
 │   ├── security-nat-vpn.md  ASA, NAT and IPsec design
 │   ├── services.md          DHCP, DNS, email on Local Server
 │   ├── wireless.md          WLC, SSIDs, access points
-│   ├── verification.md      Test plan and commands
-│   ├── known-issues.md      Open issues and recommended fixes
 └── topology/
     └── topology.png
 ```
