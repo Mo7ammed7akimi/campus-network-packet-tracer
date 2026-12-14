@@ -32,9 +32,6 @@ firewall, a layer-3 core, two floors, servers and wireless, plus a remote branch
 │   ├── wireless.md          WLC, SSIDs, access points
 │   ├── verification.md      Test plan and commands
 │   ├── known-issues.md      Open issues and recommended fixes
-│   └── images/              Screenshots of server and WLC settings
-├── configs/                 Sanitized running-configs (see note below)
-│   └── fixes.md             Recommended changes not yet applied
 └── topology/
     └── topology.png
 ```
