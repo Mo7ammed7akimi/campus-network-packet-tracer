@@ -29,6 +29,30 @@ SMTP and POP3 enabled. Domain `mytestsite.com`. Users: `mohammed`, `nur`, `awsan
 
 ![Email](images/local-server-email.png)
 
-## Web and FTP
+## Web (HTTP/HTTPS)
 
-**TODO:** add the HTTP and FTP service settings (screenshots from the Services tab).
+| Setting | Value |
+|---|---|
+| HTTP | On |
+| HTTPS | On |
+| Server | Local Server (192.168.10.2) |
+| Name resolution | `mytestsite.com` and `www.mytestsite.com` resolve to 192.168.10.2 via the local DNS records |
+
+Files in the File Manager are the Packet Tracer defaults: `index.html`, `helloworld.html`, `image.html`, `copyrights.html` and `cscoptlogo177x111.jpg`. Clients can browse to `http://www.mytestsite.com` to confirm DNS and web access.
+
+![HTTP](images/local-server-http.png)
+
+## FTP
+
+| Setting | Value |
+|---|---|
+| Service | On |
+| Server | Local Server (192.168.10.2) |
+
+| User | Password | Permissions |
+|---|---|---|
+| `Mohammed` | `<FTP_PASSWORD>` | Read, Write, Delete, Rename, List (RWDNL) |
+| `Nur` | `<FTP_PASSWORD>` | Read only (R) |
+| `cisco` | `<FTP_PASSWORD>` | Read, Write, Delete, Rename, List (RWDNL) |
+
+The file list on the server holds the default Packet Tracer IOS and ASA images (for example `asa842-k8.bin` and `asa923-k8.bin`). These can be used for TFTP/FTP backup and restore tests. Passwords are not published in this repository.
