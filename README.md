@@ -1,4 +1,4 @@
-# Campus Network: Main Branch + Selangor Branch (Cisco Packet Tracer)
+# Multi-Site Enterprise Network (Cisco Packet Tracer)
 
 A two-site enterprise network lab built in Cisco Packet Tracer: a main site with a
 firewall, a layer-3 core, two floors, servers and wireless, plus a remote branch
