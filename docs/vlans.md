@@ -2,7 +2,7 @@
 
 | VLAN | Name (as configured) | Subnet | Where it exists | Notes |
 |---|---|---|---|---|
-| 10 | `Basement` (core) / `Management` | 192.168.10.0/24 | Core, Floor1 | Servers and WLC. Name is inconsistent; not used on the floors |
+| 10 | `Basement` (core) / `Management` | 192.168.10.0/24 | Core, Basement | Servers and WLC. Name is inconsistent; not used on the floors |
 | 20 | `Floor1` | 192.168.20.0/24 | Core, Floor1 | Floor 1 wired clients and the Floor 1 AP |
 | 30 | `Floor2` | 192.168.30.0/24 | Core, Floor2 | Floor 2 wired clients and the Floor 2 AP |
 | 99 | `Guest_WIFI` | none | Floor1, Floor2 only | **Incomplete**: no SVI, no DHCP pool, no ports, not on the core |
