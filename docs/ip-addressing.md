@@ -35,7 +35,6 @@
 | Local Server | Fa0 | 192.168.10.2/24 | Core Fa0/1 |
 | WLC | Gi0 | 192.168.10.3/24 | Core Fa0/2 |
 | Google Server | Fa0 | 8.8.8.8/24, no gateway | ISP switch |
-| Printer2 | Fa0 | 192.168.50.3 (static) | Switch_branch Fa0/20 |
 
 ## Routing summary
 
